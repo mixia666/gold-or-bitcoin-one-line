@@ -2,7 +2,8 @@
 
 One line of 140 characters or fewer: a year from today, will gold or
 Bitcoin be the better store of value, and why? Deterministic: the same
-line, byte for byte, on every run. No network, no randomness.
+line, byte for byte, on every run. No network, no randomness. The line
+must be exactly one line: no internal newline, no trailing whitespace.
 
 The pick: Bitcoin. Gold sits ~30% below its January 2026 peak (~$5,477)
 at ~$3,795/oz and pays nothing to hold, while Bitcoin just ripped 9% in
